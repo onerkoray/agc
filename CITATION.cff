@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the AGC reader and the original sources used in your research separately."
+title: "Archive of Global Communications (AGC) — SQLite reader"
+type: software
+version: "0.12.1"
+repository-code: "https://github.com/onerkoray/agc"
+authors:
+  - family-names: "Öner"
+    given-names: "Koray"
+    orcid: "https://orcid.org/0009-0005-8730-3577"

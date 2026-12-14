@@ -1,0 +1,9 @@
+/target/
+*.sqlite*
+*.db
+/input/
+/sources/
+/data/
+/research/
+/reference/
+*.zip

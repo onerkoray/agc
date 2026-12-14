@@ -1,0 +1,14 @@
+[package]
+name = "agc"
+version = "0.12.1"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+description = "Read-only client for the Archive of Global Communications"
+
+[dependencies]
+anyhow = "1"
+rusqlite = { version = "0.44", features = ["bundled"] }
+
+[lints.rust]
+unsafe_code = "forbid"
