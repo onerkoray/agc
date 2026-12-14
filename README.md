@@ -1,4 +1,6 @@
-# Archive of Global Communications
+# <img src="brand/logo.svg" width="36" alt=""> Archive of Global Communications
+
+[Try the reader](https://agc.korayoner.dev/) · [1912 cable rates and wages](https://agc.korayoner.dev/tariffs)
 
 [![Reader checks](https://github.com/onerkoray/agc/actions/workflows/checks.yml/badge.svg)](https://github.com/onerkoray/agc/actions/workflows/checks.yml)
 [![Cite AGC](https://img.shields.io/badge/cite-CITATION.cff-28766a)](CITATION.cff)
@@ -55,4 +57,4 @@ The reader uses read-only SQLite connections and tab-separated output. The `chec
 
 ## Citation and reuse
 
-Cite the reader using [CITATION.cff](CITATION.cff). Cite the original sources separately for any historical findings. The project licence is pending. No additional reuse licence is granted for the original project material. Dependencies retain their own terms.
+Cite the reader using [CITATION.cff](CITATION.cff). Cite the original sources separately for any historical findings. The original reader code is available under [Apache-2.0](LICENSE). See [data and other rights](DATA-LICENSE.md). Dependencies retain their own terms.
