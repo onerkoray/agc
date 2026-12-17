@@ -58,3 +58,5 @@ The reader uses read-only SQLite connections and tab-separated output. The `chec
 ## Citation and reuse
 
 Cite the reader using [CITATION.cff](CITATION.cff). Cite the original sources separately for any historical findings. The original reader code is available under [Apache-2.0](LICENSE). See [data and other rights](DATA-LICENSE.md). Dependencies retain their own terms.
+
+Source code · Software Heritage [`swh:1:rev:ad20af8ca857f61a436c40143f5a19d37a68d167`](https://archive.softwareheritage.org/swh:1:rev:ad20af8ca857f61a436c40143f5a19d37a68d167/)
